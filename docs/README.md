@@ -83,7 +83,7 @@ This metaphor represents the full lifecycle: planting (deploying with `sow`) con
 [licence_url]: https://plowman.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/plowman/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/plowman
-[readthedocs_badge]: https://readthedocs.org/projects/plowman/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/plowman/badge/?version=latest
 [readthedocs_url]: https://plowman.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/plowman
 [pypi_url]: https://pypi.org/project/plowman
