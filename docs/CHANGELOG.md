@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ## [Unreleased]
 
+### Removed
+
+- Dropped Python 3.10 support. Python 3.11 is now the minimum.
+
 ## [0.5.2] - 2026-06-29
 
 ### Fixed
