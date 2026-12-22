@@ -89,7 +89,7 @@ This metaphor represents the full lifecycle: planting (deploying with `sow`) con
 [docs_badge]: https://github.com/spapanik/plowman/actions/workflows/pages.yml/badge.svg
 [docs_url]: https://github.com/spapanik/plowman/actions/workflows/pages.yml
 [licence_badge]: https://img.shields.io/pypi/l/plowman
-[licence_url]: https://plowman.readthedocs.io/en/stable/LICENSE/
+[licence_url]: https://spapanik.github.io/plowman/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/plowman/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/plowman
 [pypi_badge]: https://img.shields.io/pypi/v/plowman
@@ -100,5 +100,5 @@ This metaphor represents the full lifecycle: planting (deploying with `sow`) con
 [yam_url]: https://github.com/spapanik/yamk
 [ruff_badge]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v1.json
 [ruff_url]: https://github.com/charliermarsh/ruff
-[Documentation]: https://plowman.readthedocs.io/en/stable/
-[Changelog]: https://plowman.readthedocs.io/en/stable/CHANGELOG/
+[Documentation]: https://spapanik.github.io/plowman/
+[Changelog]: https://spapanik.github.io/plowman/CHANGELOG/
